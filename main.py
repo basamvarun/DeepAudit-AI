@@ -19,7 +19,7 @@ import time
 # Suppress Tree-sitter deprecation warnings
 warnings.filterwarnings("ignore", category=FutureWarning, module="tree_sitter")
 
-app = typer.Typer(help="Advanced Hybrid Static + AI Code Analysis System")
+app = typer.Typer(help="DeepAudit AI - Advanced Hybrid Static + AI Code Analysis System")
 console = Console()
 
 @app.command(name="analyze")
@@ -92,7 +92,7 @@ def analyze(
 @app.command()
 def version():
     """Show system version."""
-    console.print("[bold green]Advanced Code Analyzer v2.0.0[/bold green]")
+    console.print("[bold cyan]DeepAudit AI v2.1.0[/bold cyan]")
 
 async def run_analysis(folder: Path, output: Path, vllm_url: str, generate_fixes: bool, analysis_mode: str = "full"):
     """
